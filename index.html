@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>DIDIHOMES LAGOS | Luxury Apartments & Shortlets</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="loader">
+    <h1>DIDIHOMES</h1>
+    <p>L A G O S</p>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="#home" class="logo">
+      <span>◆</span>
+      <div>DIDIHOMES<small>L A G O S</small></div>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav id="navigation">
+      <a href="#home">Home</a>
+      <a href="#properties">Properties</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a href="#properties" class="nav-book">Book Now</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+
+    <div class="hero-content reveal">
+
+      <span class="eyebrow">PREMIUM APARTMENTS & SHORTLETS</span>
+
+      <h1>Luxury.<br><span>Comfort.</span> Affordable.</h1>
+
+      <p>
+        Experience the best of Lagos with our premium
+        apartments, shortlets and rentals.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#properties" class="gold-btn">Explore Apartments →</a>
+        <button class="outline-btn" id="heroTour">▶ Watch Tour</button>
+      </div>
+
+      <!-- BOOKING SEARCH -->
+      <div class="booking-search">
+
+        <div class="booking-title">
+          <span>✦</span>
+          <div>
+            <h3>Find Your Perfect Stay</h3>
+            <p>Tell us what you're looking for</p>
+          </div>
+        </div>
+
+        <form id="bookingSearch">
+
+          <div class="booking-fields">
+
+            <div class="booking-field">
+              <label for="checkIn">CHECK IN</label>
+              <input type="date" id="checkIn" required>
+            </div>
+
+            <div class="booking-field">
+              <label for="checkOut">CHECK OUT</label>
+              <input type="date" id="checkOut" required>
+            </div>
+
+            <div class="booking-field">
+              <label for="guests">GUESTS</label>
+              <select id="guests" required>
+                <option value="1">1 Guest</option>
+                <option value="2" selected>2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="7">7 Guests</option>
+                <option value="8">8 Guests</option>
+                <option value="9">9 Guests</option>
+                <option value="10">10 Guests</option>
+              </select>
+            </div>
+
+            <div class="booking-field">
+              <label for="rooms">ROOMS</label>
+              <select id="rooms" required>
+                <option value="1">1 Room</option>
+                <option value="2">2 Rooms</option>
+                <option value="3">3 Rooms</option>
+                <option value="4">4 Rooms</option>
+                <option value="5">5 Rooms</option>
+              </select>
+            </div>
+
+          </div>
+
+          <button type="submit" class="search-button">
+            <span>⌕</span> Search Apartments
+          </button>
+
+        </form>
+
+      </div>
+
+      <div class="hero-stats">
+        <div><strong>1,260+</strong><small>Happy Guests</small></div>
+        <div><strong>2,022</strong><small>Followers</small></div>
+        <div><strong>44.2K</strong><small>Likes</small></div>
+      </div>
+
+    </div>
+
+    <div class="hero-image reveal">
+      <img src="" alt="Luxury apartment interior" id="heroImage">
+    </div>
+
+  </section>
+
+  <!-- PROPERTIES -->
+  <section class="properties section" id="properties">
+
+    <div class="section-heading reveal">
+      <span>OUR PROPERTIES</span>
+      <h2>Featured Apartments</h2>
+      <p>Discover beautiful spaces designed for comfort.</p>
+    </div>
+
+    <div id="searchMessage" class="search-message"></div>
+
+    <div class="property-grid" id="propertyGrid"></div>
+
+  </section>
+
+  <!-- WHY TRUST US -->
+  <section class="trust section" id="about">
+
+    <div class="section-heading reveal">
+      <span>WHY CHOOSE US</span>
+      <h2>Why Trust Us?</h2>
+    </div>
+
+    <div class="trust-grid">
+
+      <div class="trust-card reveal">
+        <span>🛡️</span>
+        <h3>Safe & Secure</h3>
+        <p>Reliable booking assistance.</p>
+      </div>
+
+      <div class="trust-card reveal">
+        <span>🎧</span>
+        <h3>24/7 Support</h3>
+        <p>We're available to assist you.</p>
+      </div>
+
+      <div class="trust-card reveal">
+        <span>💎</span>
+        <h3>Luxury Amenities</h3>
+        <p>Comfortable living experiences.</p>
+      </div>
+
+      <div class="trust-card reveal">
+        <span>📍</span>
+        <h3>Prime Locations</h3>
+        <p>Explore beautiful Lagos locations.</p>
+      </div>
+
+      <div class="trust-card reveal">
+        <span>🤝</span>
+        <h3>Guest Satisfaction</h3>
+        <p>Hospitality you can trust.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section" id="services">
+
+    <div class="section-heading reveal">
+      <span>WHAT WE OFFER</span>
+      <h2>Our Services</h2>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card reveal">
+        <h3>Luxury Shortlets</h3>
+        <p>Beautiful apartments for short stays.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <h3>Apartment Rentals</h3>
+        <p>Find comfortable spaces in Lagos.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <h3>Property Sales</h3>
+        <p>Explore property ownership opportunities.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <h3>Property Management</h3>
+        <p>Professional property assistance.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews section" id="reviews">
+
+    <div class="section-heading reveal">
+      <span>GUEST EXPERIENCES</span>
+      <h2>What People Say</h2>
+    </div>
+
+    <div class="review-content reveal">
+      <h2>★★★★★</h2>
+      <p>Discover comfortable stays and beautiful apartments with Didihomes Lagos.</p>
+    </div>
+
+  </section>
+
+  <!-- BOOKING BANNER -->
+  <section class="booking-banner reveal">
+    <div>
+      <span>YOUR COMFORT IS OUR PRIORITY</span>
+      <h2>Ready for a Better Stay?</h2>
+      <p>Find your next beautiful apartment in Lagos.</p>
+      <a href="#properties" class="gold-btn">Explore Apartments →</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+
+    <div class="section-heading reveal">
+      <span>GET IN TOUCH</span>
+      <h2>Let's Find Your Apartment</h2>
+    </div>
+
+    <div class="contact-box reveal">
+      <h3>DIDIHOMES LAGOS</h3>
+      <p>📍 Lagos, Nigeria</p>
+      <p>📞 +234 704 147 1778</p>
+      <a href="https://wa.me/2347041471778" class="gold-btn">
+        Chat on WhatsApp →
+      </a>
+    </div>
+
+  </section>
+
+  <!-- VIDEO MODAL -->
+  <div class="video-modal" id="videoModal">
+    <div class="video-container">
+      <button class="close-modal" id="closeVideo">✕</button>
+      <video id="apartmentVideo" controls playsinline></video>
+      <h3 id="videoTitle">Apartment Walkthrough</h3>
+    </div>
+  </div>
+
+  <!-- APARTMENT DETAILS MODAL -->
+  <div class="details-modal" id="detailsModal">
+    <div class="details-container">
+
+      <button class="close-modal" id="closeDetails">✕</button>
+
+      <div id="apartmentDetails"></div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+
+    <div class="footer-content">
+
+      <div>
+        <h2>DIDIHOMES</h2>
+        <p>Luxury. Comfort. Affordable.</p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#properties">Properties</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div>
+        <h3>Contact</h3>
+        <p>+234 704 147 1778</p>
+        <p>Lagos, Nigeria</p>
+      </div>
+
+    </div>
+
+    <p class="copyright">
+      © 2026 Didihomes Lagos. All rights reserved.
+    </p>
+
+  </footer>
+
+  <button id="backTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
